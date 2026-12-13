@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorteador de números</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="apresentacao">
+      <p class="marca">✿ NUMBERS</p>
+      <p class="legenda">ONLINE — GRATUITO</p>
+      <h1>SORTEADOR<br>DE NÚMEROS</h1>
+      <p>Defina o intervalo e a quantidade de números que deseja sortear.</p>
+    </section>
+
+    <section class="sorteio">
+      <h2>QUERO SORTEAR:</h2>
+      <div class="campos">
+        <label>NÚMEROS<input id="quantidade" type="number" min="1" value="2"></label>
+        <label>DE<input id="minimo" type="number" value="1"></label>
+        <label>ATÉ<input id="maximo" type="number" value="100"></label>
+      </div>
+      <label class="opcao"><input id="semRepetir" type="checkbox" checked>Não repetir número</label>
+      <button id="sortear">SORTEAR →</button>
+      <p id="resultado" aria-live="polite"></p>
+    </section>
+  </main>
+  <script src="script.js" defer></script>
+</body>
+</html>
